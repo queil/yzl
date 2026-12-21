@@ -19,7 +19,7 @@
 
   <ItemGroup>
     <PackageReference Include="Yzl" Version="2.*" />
-    <PackageReference Include="YamlDotNet" Version="16.*" />
+    <PackageReference Include="YamlDotNet" Version="18.*" />
   </ItemGroup>
 
 </Project>
